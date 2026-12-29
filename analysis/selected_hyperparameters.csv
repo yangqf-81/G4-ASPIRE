@@ -1,0 +1,4 @@
+﻿Representation,Width,Steps,Head,Dropout,Batch,Learning rate
+Node2Vec,–,–,1024,0,128,0.005
+GNN only,60,6,512,0.1,128,0.0005
+GNN + Node2Vec,60,6,512,0.1,128,0.0005

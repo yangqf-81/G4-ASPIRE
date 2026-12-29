@@ -1,0 +1,38 @@
+{
+  "n2v": {
+    "head": 1024,
+    "drop": 0,
+    "end": 0,
+    "batch": 128,
+    "lr": 0.005,
+    "wd": 0,
+    "p": 2,
+    "network": "C55"
+  },
+  "graph": {
+    "width": 60,
+    "steps": 6,
+    "head": 512,
+    "drop": 0.1,
+    "end": 0.1,
+    "batch": 128,
+    "lr": 0.0005,
+    "wd": 0.0,
+    "layer": "NN",
+    "p": 1,
+    "network": null
+  },
+  "joint": {
+    "width": 60,
+    "steps": 6,
+    "head": 512,
+    "drop": 0.1,
+    "end": 0.1,
+    "batch": 128,
+    "lr": 0.0005,
+    "wd": 0.0,
+    "layer": "NN",
+    "p": 1,
+    "network": "C55"
+  }
+}

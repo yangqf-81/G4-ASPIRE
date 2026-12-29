@@ -1,0 +1,7 @@
+﻿Representation,Statistic,AUROC,AP,Accuracy,Precision,Recall,F1
+Node2Vec,Mean,0.911,0.918,0.845,0.842,0.849,0.844
+Node2Vec,SD,0.012,0.014,0.020,0.048,0.033,0.020
+GNN only,Mean,0.959,0.964,0.900,0.905,0.892,0.898
+GNN only,SD,0.006,0.007,0.013,0.035,0.033,0.013
+GNN + Node2Vec,Mean,0.963,0.968,0.907,0.911,0.902,0.906
+GNN + Node2Vec,SD,0.006,0.006,0.016,0.040,0.025,0.014
