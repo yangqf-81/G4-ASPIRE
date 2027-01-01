@@ -1,4 +1,4 @@
-# Task-Adaptive AI-Guided Library Customization Enables Targeted G-Quadruplex Ligand Discovery
+# AI-Customized Libraries for High-Throughput Screening of Targeted G-Quadruplex Ligands
 
 G4-ASPIRE provides molecular graphs, similarity-network representations and five-member ensembles for pan-G4, KRAS G4 and RNA G4 prediction.
 
@@ -9,7 +9,7 @@ G4-ASPIRE provides molecular graphs, similarity-network representations and five
 - `scripts/` contains training, prediction and evaluation tools.
 - `libraries/` and `screening/` share project compound identifiers. Each screening row represents one group membership. Blank cells indicate unavailable measurements or inapplicable stages.
 - `analysis/` contains fixed performance summaries, out-of-fold scores, novelty references and hit scores.
-- `analysis/molecular_docking/` contains the predicted binding pose shown in Fig. 5b.
+- `analysis/molecular_docking/` contains the predicted binding pose shown in Fig. 5e.
 
 ## Installation
 
